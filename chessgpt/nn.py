@@ -1,6 +1,6 @@
 import random
 
-from tinygpt.engine import Value
+from chessgpt.engine import Value
 
 
 class Neuron:

@@ -2,7 +2,7 @@ import math
 
 import pytest
 
-from tinygpt.engine import Value
+from chessgpt.engine import Value
 
 
 def check(f, *xs, h=1e-6):

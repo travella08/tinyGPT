@@ -1,7 +1,7 @@
 import random
 
-from tinygpt.engine import Value
-from tinygpt.nn import MLP, Layer, Neuron, train
+from chessgpt.engine import Value
+from chessgpt.nn import MLP, Layer, Neuron, train
 
 
 def test_neuron():

@@ -3,9 +3,9 @@ requires = ["setuptools>=64"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "tiny-gpt"
+name = "chess-gpt"
 version = "0.1.0"
-description = "A GPT written and trained from scratch"
+description = "A transformer that learns chess from game text, built from scratch"
 readme = "README.md"
 requires-python = ">=3.10"
 
@@ -13,7 +13,7 @@ requires-python = ">=3.10"
 dev = ["pytest"]
 
 [tool.setuptools]
-packages = ["tinygpt"]
+packages = ["chessgpt"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
